@@ -1,0 +1,332 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #d8d8d8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+/* ===========================
+      RESUME
+=========================== */
+
+.resume {
+    width: 900px;
+    min-height: 1200px;
+    background: #fff;
+    display: grid;
+    grid-template-columns: 300px 600px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .2);
+}
+
+/* ===========================
+      LEFT PANEL
+=========================== */
+
+.left {
+    background: #e8e8e8;
+    padding: 35px;
+    position: relative;
+}
+
+/* ===========================
+      PROFILE IMAGE
+=========================== */
+
+.profile {
+    width: 180px;
+    height: 180px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid #bdbdbd;
+}
+
+/* ===========================
+      SECTION
+=========================== */
+
+.section {
+    margin-bottom: 45px;
+}
+
+.section h2 {
+    font-size: 28px;
+    color: #333;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section h2 i {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #343746;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    margin-right: 12px;
+}
+
+.section p {
+    color: #444;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 12px;
+}
+
+/* ===========================
+      LANGUAGE
+=========================== */
+
+.language {
+    margin-bottom: 18px;
+}
+
+.language span {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.bar {
+    width: 100%;
+    height: 8px;
+    background: #bfbfbf;
+    border-radius: 30px;
+}
+
+.fill {
+    height: 100%;
+    background: #343746;
+    border-radius: 30px;
+}
+
+.fill100 {
+    width: 100%;
+}
+
+.fill70 {
+    width: 70%;
+}
+
+.fill50 {
+    width: 50%;
+}
+
+/* ===========================
+      SKILLS
+=========================== */
+
+.section ul {
+    list-style: none;
+}
+
+.section ul li {
+    font-size: 17px;
+    color: #333;
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 22px;
+}
+
+.section ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #000;
+    font-weight: bold;
+}
+
+/* ===========================
+      WEBSITE
+=========================== */
+
+.website {
+    margin-top: 60px;
+    text-align: center;
+    letter-spacing: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+}
+
+/* ===========================
+      RIGHT PANEL
+=========================== */
+
+.right {
+    background: #fff;
+}
+
+/* ===========================
+      HEADER
+=========================== */
+
+.header {
+    background: #343746;
+    color: #fff;
+    padding: 55px 45px;
+}
+
+.header h1 {
+    font-size: 52px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.header h3 {
+    text-transform: uppercase;
+    font-weight: 300;
+    letter-spacing: 2px;
+    font-size: 20px;
+}
+
+/* ===========================
+      CONTENT
+=========================== */
+
+.content {
+    padding: 45px;
+}
+
+.block {
+    margin-bottom: 45px;
+}
+
+.block h2 {
+    display: flex;
+    align-items: center;
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.block h2 i {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #343746;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    margin-right: 15px;
+}
+
+.block p {
+    color: #444;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.block h4 {
+    font-size: 21px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.block span {
+    font-weight: 400;
+}
+
+.block em {
+    font-size: 17px;
+}
+
+.block strong {
+    font-weight: 700;
+}
+
+.block ul {
+    margin-top: 15px;
+    padding-left: 25px;
+}
+
+.block ul li {
+    margin-bottom: 12px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #444;
+}
+
+/* ===========================
+      RESPONSIVE
+=========================== */
+
+@media(max-width:900px) {
+
+    .resume {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .left {
+        text-align: center;
+    }
+
+    .section h2 {
+        justify-content: center;
+    }
+
+    .block h2 {
+        font-size: 28px;
+    }
+
+    .header h1 {
+        font-size: 38px;
+    }
+
+    .header h3 {
+        font-size: 16px;
+    }
+
+    .content {
+        padding: 30px;
+    }
+
+}
+
+/* ===========================
+      PRINT A4
+=========================== */
+
+@media print {
+
+    body {
+        background: #fff;
+        padding: 0;
+    }
+
+    .resume {
+        width: 210mm;
+        min-height: 297mm;
+        box-shadow: none;
+    }
+
+}
